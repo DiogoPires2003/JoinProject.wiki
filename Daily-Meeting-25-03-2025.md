@@ -1,0 +1,2 @@
+"Hemos comenzado a debatir sobre los diferentes **issues** que consideramos esenciales para iniciar el desarrollo. Estos incluyen el **login**, el **registro**, el **logout** y la **página de inicio**. Por ello, hemos asignado a diferentes miembros de nuestro equipo a cada uno de estos **issues**. Tenemos planeado finalizar estos temas para la próxima sesión y así poder centrarnos en tareas más específicas del proyecto."
+
