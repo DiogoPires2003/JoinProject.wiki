@@ -1,5 +1,0 @@
-Durante la sesión de hoy, hemos comentado el progreso realizado hasta el momento. Ya se han implementado funcionalidades clave como el home, login y register. Estos componentes ya están operativos, lo cual nos permite avanzar hacia la siguiente etapa del desarrollo.
-
-A partir de ahora, nos centraremos en adaptar estas vistas para que sigan la guía de estilos proporcionada por BetterHealth. Esto implicará revisar tanto la estructura como los estilos visuales, asegurándonos de mantener coherencia con el diseño general que se espera para la aplicación.
-
-El objetivo es que, para la próxima sesión, ya contemos con estas pantallas alineadas visualmente con los lineamientos de BetterHealth, lo que nos permitirá continuar con el desarrollo de nuevas funcionalidades sin tener que retroceder en aspectos de diseño.
