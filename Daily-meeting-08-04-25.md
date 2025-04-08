@@ -1,4 +1,4 @@
-# Daily Meeting: 08-05-2025
+# Daily Meeting: 08-04-2025
 
 |  Assistant |         Role      |  
 |------------|-------------------|
@@ -17,9 +17,9 @@
 ## Actions
 | Type  |           Description          |  Owner  |  Deadline |
 |-------|--------------------------------|---------|-----------|
-|   T   | Crate login and register pages | _Diogo_ | 08-05-2025|
-|   T   |    Crate appointments page     | _Oriol_ | 08-05-2025|
-|   T   |       Crate Home page          | _Hamza_ | 08-05-2025|
+|   T   | Crate login and register pages | _Diogo_ | 08-04-2025|
+|   T   |    Crate appointments page     | _Oriol_ | 08-04-2025|
+|   T   |       Crate Home page          | _Hamza_ | 08-04-2025|
 
 T: Task
 D: Decision
