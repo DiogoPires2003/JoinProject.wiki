@@ -1,4 +1,4 @@
-# Daily Meeting: DD-MM-YYYY
+# Daily Meeting: 08-05-2025
 
 |  Assistant |         Role      |  
 |------------|-------------------|
