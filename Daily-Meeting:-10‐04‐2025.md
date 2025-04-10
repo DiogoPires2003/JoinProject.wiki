@@ -11,7 +11,7 @@
 |----------|----------------------------|---------|-----------------------------------|
 |   _P1_   | _merge Login And Register_ | _Diogo_ | _merge login and register to dev_ |
 |   _P2_   |    _merge Appointments_    | _Oriol_ |    _merge appointments to dev_    |
-|   _P3_   |     _ merge Home page_     | _Hamza_ |       _merge Home page to dev     |
+|   _P3_   |     _merge Home page_     | _Hamza_ |       _merge Home page to dev     |
 
 
 ## Actions
