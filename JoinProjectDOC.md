@@ -12,7 +12,7 @@
 
 ### Prerequisites
 
-* To run the repository localy yo have to install python 3 and Doceker-compose
+* To run the repository localy yo have to install python 3 and Docker
 
 ### Installation
 
