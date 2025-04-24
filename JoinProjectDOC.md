@@ -1,14 +1,14 @@
 # Documentation for BetterHealthWeb
 
 
-## Overview
+### Overview
 
 * This page has been created for the purpose of fulfilling the requirements of a clinic that contacted our development team. It is aimed at all stakeholders of that clinic.
 * We have used Django for the backend and HTML, CSS and JavaScript, for the frontend.
 * Link to the live website [TODO]
 * Link to the repository: [https://github.com/DiogoPires2003/JoinProject/]
 
-## Getting Started
+### Getting Started
 
 ### Prerequisites
 
@@ -56,7 +56,7 @@
     * Service: Services catalog (id, name, description).
     *Appointment: Linked to Patient and optional Service; unique constraint (patient, date, start_hour, end_hour).
 
-   ### Forms
+    ### Forms
 
     * PatientForm: Field validation for ID, phone, and password.
     * AppointmentForm & ModifyAppointmentsForm: Booking/modification logic with conflict checking.
@@ -93,19 +93,19 @@
     ### URLs
 
     */admin/                  → Admin panel
-*/login/                  → Login page
-*/register/               → Patient registration
-*/logout/                 → Logout
-*/                        → Homepage
-*/appointments/           → Book appointment
-*/my-appointments/        → My appointments
-*/citas/modificar/<id>/   → Modify appointment
-*/cancel_appointment/<id> → Cancel appointment (AJAX)
-*/api/servicios/          → Services endpoints (JSON)
-*/nosotros/               → About Us page
-*/centros/                → Centers page
-*/servicios-salud/        → Health Services page
-*/contacto/               → Contact page
+    */login/                  → Login page
+    */register/               → Patient registration
+    */logout/                 → Logout
+    */                        → Homepage
+    */appointments/           → Book appointment
+    */my-appointments/        → My appointments
+    */citas/modificar/<id>/   → Modify appointment
+    */cancel_appointment/<id> → Cancel appointment (AJAX)
+    */api/servicios/          → Services endpoints (JSON)
+    */nosotros/               → About Us page
+    */centros/                → Centers page
+    */servicios-salud/        → Health Services page
+    */contacto/               → Contact page
 
     ### Database & Migrations
 
@@ -113,40 +113,40 @@
     * Production: PostgreSQL recommended
     * Use python manage.py makemigrations && python manage.py migrate to manage migrations.
 
-### API Documentation 
+    ### API Documentation 
 
-* GET /api/servicios/
-* You can use tools like Swagger/OpenAPI for more comprehensive API documentation, but a basic overview here can be helpful.
+    * GET /api/servicios/
+    * You can use tools like Swagger/OpenAPI for more comprehensive API documentation, but a basic overview here can be helpful.
 
     ### Example API Endpoint: `/api/users/`
 
-    * **Authentication flow:
+    *** Authentication flow:
+ 
+    * POST to /token using credentials from .env
 
-POST to /token using credentials from .env
-
-Retrieve access_token
+    * Retrieve access_token
 
 GET /servicios-clinica/ with Authorization: Bearer <token> header
 
 
-    * **Response: JSON array of {id, nombre, descripcion} objects.**
+    ***Response: JSON array of {id, nombre, descripcion} objects.**
         
-## Deployment 
+    ### Deployment 
 
-*Set environment variables in .env
-* Set up PostgreSQL and static files
-* Run docker-compose up --build --scale web=3 or equivalent for production
+    *Set environment variables in .env
+    * Set up PostgreSQL and static files
+    * Run docker-compose up --build --scale web=3 or equivalent for production
 
-## Contributing 
-* Fork & Branch: Create separate branches per feature
-* Style: Follow Django best practices
-* Pull Requests: Ensure peer review
-* Issues: Report bugs or suggestions via GitHub
+    ### Contributing 
+    * Fork & Branch: Create separate branches per feature
+    * Style: Follow Django best practices
+    * Pull Requests: Ensure peer review
+    * Issues: Report bugs or suggestions via GitHub
 
-## License
+    ### License
 
-* Distributed under the MIT License. See LICENSE in the repository.
+    * Distributed under the MIT License. See LICENSE in the repository.
 
-## Contact
+    ### Contact
 
-* For support or questions, open an issue on GitHub or email
+    * For support or questions, open an issue on GitHub
