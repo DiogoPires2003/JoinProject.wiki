@@ -45,6 +45,7 @@
 
     * External API: Fetch service catalog using token authentication.
     * Local Storage: Automatically saves new services using Service.objects.get_or_create.
+
     ### Static Pages
     * Includes: About Us, Centers, Health Services, Contact — all with informational content and contact forms.
    
