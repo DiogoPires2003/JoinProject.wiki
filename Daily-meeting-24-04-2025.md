@@ -1,4 +1,4 @@
-# Daily Meeting: 25-04-2025
+# Daily Meeting: 24-04-2025
 
 |  Assistant |        Role       |  
 |------------|-------------------|
@@ -18,8 +18,8 @@
 | Type  |           Description          |  Owner  |  Deadline |
 |-------|--------------------------------|---------|-----------|
 |   T   | Repair bugs   | _Diogo_ | 22-04-2025|
-|   T   |    Finish documentation for sprint 1   | _Oriol_ | 22-04-2025|
-|   T   |      Finish documentation for sprint 1         | _Hamza_ | 22-04-2025|
+|   T   |    Finish documentation for sprint 1   | _Oriol_ | 24-04-2025|
+|   T   |      Finish documentation for sprint 1         | _Hamza_ | 24-04-2025|
 
 T: Task
 D: Decision
