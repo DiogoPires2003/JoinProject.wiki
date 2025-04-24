@@ -28,21 +28,22 @@
 ![Burndown](Burndown_Chart_2025-04-24.png)
 
 
-[DESCRIPTION GOES HERE]
+The sprint showed work management with an initial phase of growth in open items. Subsequently, steady progress was observed, although with a significant increase in mid-April that required adjustments. Despite this peak, the team achieved a substantial reduction in work, culminating in the completion of the sprint goals. This development highlights the ability to respond to challenges and the dedication to deliver value.
 
 
 ## Brun-up (Velocity) Graph
 
 ![Burnup](Burnup_Chart_2025-04-24.png)
 
-[DESCRIPTION GOES HERE]
+This sprint's Burn-up chart illustrates a steady pace of issue closure for a significant portion, followed by a notable acceleration in the latter part. While the initial velocity was consistent, the final push demonstrates a strong drive to complete the planned work. This pattern suggests we might explore in the retrospective how we can maintain a more consistent closure rate throughout the sprint to better predict our progress.
 
 ## Client Improvements 
 
-For the conclusions we need to reflect improvement points reflected by our customer. 
+For the conclusions, we need to reflect improvement points suggested by our customer. 
 
-| Client Improvement  | Description |  
-|---|---|
-| Client Improvement Action 1 | Task Description  |  
-| Client Improvement Action 2  |  Task Description | 
-| Client Improvement Action 3  |  Task Description | 
+| Client Improvement               | Description                                                                                   |  
+|----------------------------------|-----------------------------------------------------------------------------------------------|
+| Registration Permission Check    | We should consult the clinic to determine whether all patients should be allowed to register.|
+| Registration Limit Per User      | The system should enforce a limit on the number of registrations per user for security reasons.|
+| Patient Data Editing             | Patients should be able to edit their personal data from their account.                      |
+| Restore Deleted Appointments     | The client wants the ability to restore deleted appointments in case they were removed by mistake.|
