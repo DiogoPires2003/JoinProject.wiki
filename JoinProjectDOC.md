@@ -78,15 +78,13 @@
 
     ### Views
 
-    * Views
+    *Auth: login_view, register, patient_logout
 
-*Auth: login_view, register, patient_logout
+    *Appointments: appointment_list, my_appointments, modify_appointment, cancel_appointment
 
-*Appointments: appointment_list, my_appointments, modify_appointment, cancel_appointment
+    *API Proxy: get_services, get_service_names
 
-*API Proxy: get_services, get_service_names
-
-*Static Content: home, nosotros, centros, servicios_salud, contacto, pedir_cita, booking_success
+    *Static Content: home, nosotros, centros, servicios_salud, contacto, pedir_cita, booking_success
 
     ### Templates
 
