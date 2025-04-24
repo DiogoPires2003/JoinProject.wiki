@@ -25,15 +25,15 @@
 
 ## Burn-down Graph
 
+![Burndown](Burndown_Chart_2025-04-24.png)
 
 
 [DESCRIPTION GOES HERE]
 
 
 ## Brun-up (Velocity) Graph
-*Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
-[IMAGE GOES HERE]
+![Burnup](Burnup_Chart_2025-04-24.png)
 
 [DESCRIPTION GOES HERE]
 
