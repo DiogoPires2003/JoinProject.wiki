@@ -36,22 +36,17 @@
 
 ## Core Features
 
-* Describe the main functionalities of your website. Break it down into logical sections.
-* For each feature:
-    * Provide a clear name or title.
-    * Explain what the feature does and how users can interact with it.
-    * Include screenshots or code examples if they help illustrate the functionality.
+    ### User Authentication
 
-    ### Example Feature 1: User Authentication
+    * Registration: Patients fill in personal information, ID, email, phone, password, and insurance info.
+    * Email Confirmation: Automatically sent upon account creation.
+    * Login/Logout: Secure access with hashed passwords and session management.
 
-    * Explanation of how users can register, log in, and log out.
-    * Mention any specific roles or permissions if applicable.
-    * (Optional) Screenshots of the login/registration pages.
+    ### Appointment Management
 
-    ### Example Feature 2: [Nombre de otra funcionalidad]
-
-    * Description of this feature and its purpose.
+    * Book Appointment: Select service, date, and time; overlapping is prevented.
     * Steps on how to use it.
+
 
 ## Technical Details (Optional but Recommended)
 
@@ -181,7 +176,15 @@
 
     ### Views
 
-    * Explain the main Django views and what they handle.
+    * Views
+
+*Auth: login_view, register, patient_logout
+
+*Appointments: appointment_list, my_appointments, modify_appointment, cancel_appointment
+
+*API Proxy: get_services, get_service_names
+
+*Static Content: home, nosotros, centros, servicios_salud, contacto, pedir_cita, booking_success
 
     ### Templates
 
@@ -189,46 +192,61 @@
 
     ### URLs
 
-    * Overview of the main URL patterns.
+    */admin/                  → Admin panel
+*/login/                  → Login page
+*/register/               → Patient registration
+*/logout/                 → Logout
+*/                        → Homepage
+*/appointments/           → Book appointment
+*/my-appointments/        → My appointments
+*/citas/modificar/<id>/   → Modify appointment
+*/cancel_appointment/<id> → Cancel appointment (AJAX)
+*/api/servicios/          → Services endpoints (JSON)
+*/nosotros/               → About Us page
+*/centros/                → Centers page
+*/servicios-salud/        → Health Services page
+*/contacto/               → Contact page
 
-    ### Database
+    ### Database & Migrations
 
-    * Mention the database used (e.g., PostgreSQL, SQLite).
-    * Explain any important database migrations.
+    * Development: SQLite by default
+    * Production: PostgreSQL recommended
+    * Use python manage.py makemigrations && python manage.py migrate to manage migrations.
 
-## API Documentation (If Applicable)
+### API Documentation 
 
-* If your website has an API, document its endpoints, methods, parameters, and responses.
+* GET /api/servicios/
 * You can use tools like Swagger/OpenAPI for more comprehensive API documentation, but a basic overview here can be helpful.
 
     ### Example API Endpoint: `/api/users/`
 
-    * **Method:** `GET`
-    * **Description:** Retrieves a list of all users.
-    * **Response:**
-        ```json
-        [
-            {"id": 1, "username": "john_doe"},
-            {"id": 2, "username": "jane_doe"}
-        ]
-        ```
+    * **Authentication flow:
 
-## Deployment (Optional)
+POST to /token using credentials from .env
 
-* If you have specific deployment instructions, include them here.
-* Mention the hosting platform (e.g., Heroku, AWS, DigitalOcean).
-* Outline the steps involved in deploying the website.
+Retrieve access_token
 
-## Contributing (If it's an open source project)
+GET /servicios-clinica/ with Authorization: Bearer <token> header
 
-* Guidelines for developers who want to contribute to the project.
-* Mention how to submit bug reports, feature requests, and pull requests.
-* Code style guidelines.
+
+    * **Response: JSON array of {id, nombre, descripcion} objects.**
+        
+## Deployment 
+
+*Set environment variables in .env
+* Set up PostgreSQL and static files
+* Run docker-compose up --build --scale web=3 or equivalent for production
+
+## Contributing 
+* Fork & Branch: Create separate branches per feature
+* Style: Follow Django best practices
+* Pull Requests: Ensure peer review
+* Issues: Report bugs or suggestions via GitHub
 
 ## License
 
-* Specify the license under which the project is distributed (e.g., MIT, Apache 2.0).
+* Distributed under the MIT License. See LICENSE in the repository.
 
 ## Contact
 
-* How users can reach out for support or questions (e.g., email address, issue tracker).
+* For support or questions, open an issue on GitHub or email
