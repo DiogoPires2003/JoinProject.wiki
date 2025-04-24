@@ -49,7 +49,7 @@
     ### Static Pages
     * Includes: About Us, Centers, Health Services, Contact — all with informational content and contact forms.
    
-## Technical Details 
+### Technical Details 
 
     ### Models
 
@@ -68,9 +68,6 @@
     * Appointments: appointment_list, my_appointments, modify_appointment, cancel_appointment
     * API Proxy: get_services, get_service_names
     * Static Content: home, nosotros, centros, servicios_salud, contacto, pedir_cita, booking_success
-    ### Templates
-
-    * Describe the template structure and any important template tags or filters used.
 
     ### URLs
 
@@ -117,6 +114,7 @@
     ### API Documentation 
 
     * GET /api/servicios/
+
     * You can use tools like Swagger/OpenAPI for more comprehensive API documentation, but a basic overview here can be helpful.
 
     ### Example API Endpoint: `/api/users/`
@@ -127,14 +125,14 @@
 
     * Retrieve access_token
 
-GET /servicios-clinica/ with Authorization: Bearer <token> header
+    *GET /servicios-clinica/ with Authorization: Bearer <token> header
 
 
     ***Response: JSON array of {id, nombre, descripcion} objects.**
         
     ### Deployment 
 
-    *Set environment variables in .env
+    * Set environment variables in .env
     * Set up PostgreSQL and static files
     * Run docker-compose up --build --scale web=3 or equivalent for production
 
