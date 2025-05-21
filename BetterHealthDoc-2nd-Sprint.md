@@ -1,165 +1,151 @@
-###Documentación de BetterHealthWeb
-🧭 Descripción General
-BetterHealthWeb es una plataforma web desarrollada para satisfacer las necesidades de una clínica, proporcionando funcionalidades como gestión de pacientes, reservas de citas y visualización de servicios médicos. La aplicación está construida con:
+# Documentation for BetterHealthWeb
 
-Backend: Django (Python)
 
-Frontend: HTML, CSS y JavaScript
+### Overview
 
-Contenedores: Docker y Docker Compose
+* This page has been created for the purpose of fulfilling the requirements of a clinic that contacted our development team. It is aimed at all stakeholders of that clinic.
+* We have used Django for the backend and HTML, CSS and JavaScript, for the frontend.
+* Link to the live website [TODO]
+* Link to the repository: [https://github.com/DiogoPires2003/JoinProject/]
 
-Sitio en vivo: https://joinproject.onrender.com
+### Getting Started
 
-Repositorio: https://github.com/DiogoPires2003/JoinProject
+### Prerequisites
 
-🚀 Comenzando
-✅ Requisitos Previos
-Python 3.x
+* To run the repository localy yo have to install python 3 and Docker
 
-Docker y Docker Compose
+### Installation
 
-Git
+    ```bash
+    git clone https://github.com/DiogoPires2003/JoinProject/
+    cd JoinProject
+    python -m venv venv
+    source venv/bin/activate  # On macOS/Linux
+    # venv\Scripts\activate  # On Windows
+    ```
+* You have to add the enviroment variables, to the .env file
 
-🛠️ Instalación
-Clona el repositorio:
+### Running the Development Server
 
-bash
-Copiar
-Editar
-git clone https://github.com/DiogoPires2003/JoinProject.git
-cd JoinProject
-Crea y activa un entorno virtual:
 
-bash
-Copiar
-Editar
-python -m venv venv
-source venv/bin/activate  # En macOS/Linux
-# venv\Scripts\activate    # En Windows
-Instala las dependencias:
+    ```bash
+    docker-compose up --build
+    ```
+* To access to the webiste yo have to enter to your favourtie navegator and go to http://localhost:8000
 
-bash
-Copiar
-Editar
-pip install -r requirements.txt
-Configura las variables de entorno en un archivo .env.
+## Core Features
 
-🧪 Ejecutando el Servidor de Desarrollo
-Puedes ejecutar la aplicación utilizando Docker:
+    ### User Authentication
 
-bash
-Copiar
-Editar
-docker-compose up --build
-Accede a la aplicación en tu navegador en http://localhost:8000/.
+    * Registration: Patients fill in personal information, ID, email, phone, password, and insurance info.
+    * Email Confirmation: Automatically sent upon account creation.
+    * Login/Logout: Secure access with hashed passwords and session management.
 
-🧩 Funcionalidades Principales
-👥 Autenticación de Usuarios
-Registro: Los pacientes pueden registrarse proporcionando información personal, ID, correo electrónico, teléfono, contraseña y datos del seguro médico.
+    ### Services Integration
 
-Confirmación por Correo Electrónico: Se envía automáticamente un correo de confirmación al crear una cuenta.
+    * External API: Fetch service catalog using token authentication.
+    * Local Storage: Automatically saves new services using Service.objects.get_or_create.
 
-Inicio/Cierre de Sesión: Acceso seguro con contraseñas cifradas y gestión de sesiones.
+    ### Static Pages
+    * Includes: About Us, Centers, Health Services, Contact — all with informational content and contact forms.
+   
+### Technical Details 
 
-🏥 Gestión de Citas
-Reserva de Citas: Los pacientes pueden reservar citas seleccionando fecha, hora y servicio.
+    ### Models
 
-Modificación y Cancelación: Posibilidad de modificar o cancelar citas existentes.
+    * Patient: Personal data, insurance, and hashed password; triggers confirmation email.
+    * Service: Services catalog (id, name, description).
+    *Appointment: Linked to Patient and optional Service; unique constraint (patient, date, start_hour, end_hour).
 
-Visualización de Citas: Los pacientes pueden ver sus citas programadas.
+    ### Forms
 
-📄 Páginas Estáticas
-Nosotros: Información sobre la clínica.
+    * PatientForm: Field validation for ID, phone, and password.
+    * AppointmentForm & ModifyAppointmentsForm: Booking/modification logic with conflict checking.
 
-Centros: Ubicaciones y detalles de los centros médicos.
+    ### Views
 
-Servicios de Salud: Descripción de los servicios ofrecidos.
+    * Auth: login_view, register, patient_logout
+    * Appointments: appointment_list, my_appointments, modify_appointment, cancel_appointment
+    * API Proxy: get_services, get_service_names
+    * Static Content: home, nosotros, centros, servicios_salud, contacto, pedir_cita, booking_success
 
-Contacto: Formulario de contacto para consultas.
+    ### URLs
 
-⚙️ Detalles Técnicos
-🗃️ Modelos
-Patient: Datos personales, información del seguro y contraseña cifrada; desencadena el envío de correo de confirmación.
+    * Overview of the main URL patterns.
 
-Service: Catálogo de servicios (ID, nombre, descripción).
 
-Appointment: Vinculado a Patient y Service; restricción única en (paciente, fecha, hora de inicio, hora de fin).
+    ### Views
 
-📝 Formularios
-PatientForm: Validación de campos como ID, teléfono y contraseña.
+    *Auth: login_view, register, patient_logout
 
-AppointmentForm & ModifyAppointmentsForm: Lógica para reserva y modificación de citas con verificación de conflictos.
+    *Appointments: appointment_list, my_appointments, modify_appointment, cancel_appointment
 
-👁️ Vistas
-Autenticación: login_view, register, patient_logout
+    *API Proxy: get_services, get_service_names
 
-Citas: appointment_list, my_appointments, modify_appointment, cancel_appointment
+    *Static Content: home, nosotros, centros, servicios_salud, contacto, pedir_cita, booking_success
 
-API Proxy: get_services, get_service_names
+    ### Templates
 
-Contenido Estático: home, nosotros, centros, servicios_salud, contacto, pedir_cita, booking_success
+    * Describe the template structure and any important template tags or filters used.
 
-🧭 URLs
-/admin/ → Panel de administración
+    ### URLs
 
-/login/ → Página de inicio de sesión
+    */admin/                  → Admin panel
+    */login/                  → Login page
+    */register/               → Patient registration
+    */logout/                 → Logout
+    */                        → Homepage
+    */appointments/           → Book appointment
+    */my-appointments/        → My appointments
+    */citas/modificar/<id>/   → Modify appointment
+    */cancel_appointment/<id> → Cancel appointment (AJAX)
+    */api/servicios/          → Services endpoints (JSON)
+    */nosotros/               → About Us page
+    */centros/                → Centers page
+    */servicios-salud/        → Health Services page
+    */contacto/               → Contact page
 
-/register/ → Registro de pacientes
+    ### Database & Migrations
 
-/logout/ → Cierre de sesión
+    * Development: SQLite by default
+    * Production: PostgreSQL recommended
+    * Use python manage.py makemigrations && python manage.py migrate to manage migrations.
 
-/ → Página de inicio
+    ### API Documentation 
 
-/appointments/ → Reservar cita
+    * GET /api/servicios/
 
-/my-appointments/ → Mis citas
+    * You can use tools like Swagger/OpenAPI for more comprehensive API documentation, but a basic overview here can be helpful.
 
-/citas/modificar/<id>/ → Modificar cita
+    ### Example API Endpoint: `/api/users/`
 
-/cancel_appointment/<id> → Cancelar cita (AJAX)
+    *** Authentication flow:
+ 
+    * POST to /token using credentials from .env
 
-/api/servicios/ → Endpoints de servicios (JSON)
+    * Retrieve access_token
 
-/nosotros/ → Página "Nosotros"
+    *GET /servicios-clinica/ with Authorization: Bearer <token> header
 
-/centros/ → Página de centros
 
-/servicios-salud/ → Página de servicios de salud
+    ***Response: JSON array of {id, nombre, descripcion} objects.**
+        
+    ### Deployment 
 
-/contacto/ → Página de contacto
+    * Set environment variables in .env
+    * Set up PostgreSQL and static files
+    * Run docker-compose up --build --scale web=3 or equivalent for production
 
-🗄️ Base de Datos y Migraciones
-Desarrollo: SQLite por defecto
+    ### Contributing 
+    * Fork & Branch: Create separate branches per feature
+    * Style: Follow Django best practices
+    * Pull Requests: Ensure peer review
+    * Issues: Report bugs or suggestions via GitHub
 
-Producción: Se recomienda PostgreSQL
+    ### License
 
-Usa python manage.py makemigrations y python manage.py migrate para gestionar migraciones.
+    * Distributed under the MIT License. See LICENSE in the repository.
 
-📡 Documentación de la API
-GET /api/servicios/: Obtiene el catálogo de servicios.
+    ### Contact
 
-POST /token: Autenticación utilizando credenciales del archivo .env.
-
-GET /servicios-clinica/: Requiere encabezado Authorization: Bearer <token>; devuelve un array JSON de objetos {id, nombre, descripcion}.
-
-🚀 Despliegue
-Configura las variables de entorno en el archivo .env.
-
-Configura PostgreSQL y los archivos estáticos.
-
-Ejecuta docker-compose up --build --scale web=3 o un comando equivalente para producción.
-
-🤝 Contribuyendo
-Fork y Rama: Crea ramas separadas por cada funcionalidad.
-
-Estilo: Sigue las mejores prácticas de Django.
-
-Pull Requests: Asegura la revisión por pares.
-
-Issues: Reporta errores o sugerencias a través de GitHub.
-
-📄 Licencia
-Distribuido bajo la Licencia MIT. Consulta el archivo LICENSE en el repositorio para más información.
-
-📬 Contacto
-Para soporte o preguntas, abre un issue en GitHub.
+    * For support or questions, open an issue on GitHub
