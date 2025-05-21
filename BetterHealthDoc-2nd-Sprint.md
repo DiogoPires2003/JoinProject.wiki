@@ -71,7 +71,7 @@
     
 ### Templates
 
-*Login_view: Renders the login page for user authentication (login.html)
+* Login_view: Renders the login page for user authentication (login.html)
 
 * register: Displays the patient registration form (register.html)
 
@@ -125,40 +125,74 @@
 
 ### URLs
 
-*/manage-services/                     → Manage medical services
-*/admin/services/edit/<id>/            → Edit service
-*/services/download-csv/               → Download services as CSV
-*/admin/                               → Admin panel
+* /manage-services/                     → Manage medical services
+
+* /admin/services/edit/<id>/            → Edit service
+
+* /services/download-csv/               → Download services as CSV
+
+* /admin/                               → Admin panel
+
 */login/                               → Login page
-*/register/                            → Patient registration
-*/logout/                              → Patient logout
-*/logout2/                             → Admin/Finance logout
-*/area-privada/                        → Private area (login)
+
+* /register/                            → Patient registration
+
+* /logout/                              → Patient logout
+
+* /logout2/                             → Admin/Finance logout
+
+* /area-privada/                        → Private area (login)
+
 */                                     → Homepage
-*/appointments/                        → Book appointment
-*/my-appointments/                     → My appointments
-*/appointment-history/                 → Appointment history
-*/citas/modificar/<id>/                → Modify appointment
-*/cancel_appointment/<id>/             → Cancel appointment (AJAX)
-*/get-available-hours/                 → Get available time slots
-*/manage-appointments/                 → Manage appointments (admin)
-*/manage-appointments/create/          → Create appointment (admin)
-*/manage-appointments/edit/<id>/       → Edit appointment (admin)
-*/manage-appointments/cancel/<id>/     → Cancel appointment (admin)
-*/manage-patients/                     → Manage patients
-*/patients/edit/<id>/                  → Edit patient
-*/patients/history/<id>/               → View patient’s appointment history
-*/nosotros/                            → About Us page
-*/centros/                             → Centers page
-*/servicios-salud/                     → Health Services page
-*/informacion-util/                    → Useful Information page
-*/contacto/                            → Contact page
-*/administrator-area/                  → Internal admin area
-*/financier_area/                      → Finance area
-*/individual_bill/                     → Create individual bill
-*/historial-facturas/                  → Invoice history
-*/descargar/<invoice_number>/          → Download invoice as PDF
-*/check-attendance/                    → Check appointment attendance
+
+* /appointments/                        → Book appointment
+
+* /my-appointments/                     → My appointments
+
+* /appointment-history/                 → Appointment history
+
+* /citas/modificar/<id>/                → Modify appointment
+
+* /cancel_appointment/<id>/             → Cancel appointment (AJAX)
+
+* /get-available-hours/                 → Get available time slots
+
+* /manage-appointments/                 → Manage appointments (admin)
+
+* /manage-appointments/create/          → Create appointment (admin)
+
+* /manage-appointments/edit/<id>/       → Edit appointment (admin)
+
+* /manage-appointments/cancel/<id>/     → Cancel appointment (admin)
+
+* /manage-patients/                     → Manage patients
+
+* /patients/edit/<id>/                  → Edit patient
+
+* /patients/history/<id>/               → View patient’s appointment history
+
+* /nosotros/                            → About Us page
+
+* /centros/                             → Centers page
+
+* /servicios-salud/                     → Health Services page
+
+* /informacion-util/                    → Useful Information page
+
+* /contacto/                            → Contact page
+
+* /administrator-area/                  → Internal admin area
+
+* /financier_area/                      → Finance area
+
+* /individual_bill/                     → Create individual bill
+
+* /historial-facturas/                  → Invoice history
+
+* /descargar/<invoice_number>/          → Download invoice as PDF
+
+* /check-attendance/                    → Check appointment attendance
+
 
 
 ### Database & Migrations
