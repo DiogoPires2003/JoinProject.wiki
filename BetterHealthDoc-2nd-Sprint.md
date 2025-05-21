@@ -209,7 +209,7 @@
 
 ### Example API Endpoint: `/api/users/`
 
-*** Authentication flow:
+* Authentication flow:
  
 * POST to /token using credentials from .env
 
@@ -218,7 +218,7 @@
 *GET /servicios-clinica/ with Authorization: Bearer <token> header
 
 
-***Response: JSON array of {id, nombre, descripcion} objects.**
+* Response: JSON array of {id, nombre, descripcion} objects.**
         
 ### Deployment 
 
@@ -227,6 +227,7 @@
 * Run docker-compose up --build --scale web=3 or equivalent for production
 
 ### Contributing 
+
 * Fork & Branch: Create separate branches per feature
 * Style: Follow Django best practices
 * Pull Requests: Ensure peer review
