@@ -49,15 +49,20 @@ Limitar pedir citas | Añadir restricciones para evitar solicitudes excesivas. |
 <h2 data-start="1367" data-end="1389">Client Improvements</h2>
 <p data-start="1391" data-end="1561">Based on feedback received from the client during and after the sprint, the following improvement points have been identified for consideration and future implementation:</p>
 <div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
+<html>
+<body>
+<!--StartFragment--><h2 data-start="148" data-end="170">Client Improvements</h2>
+<p data-start="172" data-end="472">Throughout the sprint, we gathered valuable feedback from the client, which has helped us identify several areas for future improvement. These points reflect usability concerns, workflow optimizations, and feature enhancements that will further align the platform with the clinic’s operational needs:</p>
+<div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
 Client Improvement | Description
 -- | --
-Registration Permission Check | Confirm with the clinic whether all users should be permitted to register as patients.
-Registration Limit Per User | Add constraints to limit how many times a user can register or request appointments.
-Patient Data Editing | Enable patients to edit their personal and contact information from within their accounts.
-Restore Deleted Appointments | Implement the ability to recover accidentally deleted appointments.
-Confirmation After Sending Email | Display a success message or screen after users send an email to ensure proper feedback.
-Improve Assistance Functionality | Fix issues in the "assistencias" section to reflect accurate attendance records.
-Responsive UI for Appointments | Ensure appointment-related pages work seamlessly across all screen sizes and devices.
+Registration Permission Control | Clarify with the clinic whether all users should be allowed to register, or if restrictions apply.
+Limit on Appointment Requests | Implement a mechanism to limit the number of appointments a single user can request to avoid abuse.
+Editable Patient Information | Allow patients to modify their personal details (e.g., phone, email) directly from their account.
+Restore Deleted Appointments | Add functionality to recover appointments deleted by mistake.
+Confirmation After Sending Emails | Ensure a clear confirmation screen is shown after a user submits an email from the platform.
+Attendance Feature Reliability | Fix inconsistencies in the “assistencias” (attendance) section to ensure accurate data tracking.
+Responsive Appointment Pages | Improve mobile responsiveness for all appointment-related views (e.g., booking, editing, history).
 
 </div></div><!--EndFragment-->
 </body>
