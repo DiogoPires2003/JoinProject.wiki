@@ -35,43 +35,43 @@
 
 ## Core Features
 
-    ### User Authentication
+### User Authentication
 
-    * Registration: Patients fill in personal information, ID, email, phone, password, and insurance info.
-    * Email Confirmation: Automatically sent upon account creation.
-    * Login/Logout: Secure access with hashed passwords and session management.
+* Registration: Patients fill in personal information, ID, email, phone, password, and insurance info.
+* Email Confirmation: Automatically sent upon account creation.
+* Login/Logout: Secure access with hashed passwords and session management.
 
-    ### Services Integration
+### Services Integration
 
-    * External API: Fetch service catalog using token authentication.
-    * Local Storage: Automatically saves new services using Service.objects.get_or_create.
+* External API: Fetch service catalog using token authentication.
+* Local Storage: Automatically saves new services using Service.objects.get_or_create.
 
-    ### Static Pages
-    * Includes: About Us, Centers, Health Services, Contact — all with informational content and contact forms.
+### Static Pages
+* Includes: About Us, Centers, Health Services, Contact — all with informational content and contact forms.
    
 ### Technical Details 
 
-    ### Models
-    * Billing : State of the bill, date of emission,amount,% of taxes .....
-    * Patient: Personal data, insurance, and hashed password; triggers confirmation email.
-    * Service: Services catalog (id, name, description).
-    *Appointment: Linked to Patient and optional Service; unique constraint (patient, date, start_hour, end_hour).
+### Models
+* Billing : State of the bill, date of emission,amount,% of taxes .....
+* Patient: Personal data, insurance, and hashed password; triggers confirmation email.
+* Service: Services catalog (id, name, description).
+*Appointment: Linked to Patient and optional Service; unique constraint (patient, date, start_hour, end_hour).
 
-    ### Forms
-    * ServiceForm: Fields:'name', 'description', 'service_type', 'price', 'covered_by_insurance', 'duration', 'available'
-    * PatientForm: Field validation for ID, phone, and password.
-    * AppointmentForm & ModifyAppointmentsForm: Booking/modification logic with conflict checking.
+### Forms
+* ServiceForm: Fields:'name', 'description', 'service_type', 'price', 'covered_by_insurance', 'duration', 'available'
+* PatientForm: Field validation for ID, phone, and password.
+* AppointmentForm & ModifyAppointmentsForm: Booking/modification logic with conflict checking.
 
-    ### Views
+### Views
 
-    * Auth: login_view, register, patient_logout
-    * Appointments: appointment_list, my_appointments, modify_appointment, cancel_appointment
-    * API Proxy: get_services, get_service_names
-    * Static Content: home, nosotros, centros, servicios_salud, contacto, pedir_cita, booking_success,profile
+* Auth: login_view, register, patient_logout
+* Appointments: appointment_list, my_appointments, modify_appointment, cancel_appointment
+* API Proxy: get_services, get_service_names
+* Static Content: home, nosotros, centros, servicios_salud, contacto, pedir_cita, booking_success,profile
     
-    ### Templates
+### Templates
 
-    * login_view: Renders the login page for user authentication (login.html)
+* login_view: Renders the login page for user authentication (login.html)
 
 * register: Displays the patient registration form (register.html)
 
@@ -123,9 +123,9 @@
 
  * servicios_salud: Lists and describes health services offered (static_pages/servicios_salud.html)
 
-    ### URLs
+### URLs
 
-    */manage-services/                     → Manage medical services
+*/manage-services/                     → Manage medical services
 */admin/services/edit/<id>/            → Edit service
 */services/download-csv/               → Download services as CSV
 */admin/                               → Admin panel
@@ -161,47 +161,47 @@
 */check-attendance/                    → Check appointment attendance
 
 
-    ### Database & Migrations
+### Database & Migrations
 
-    * Development: SQLite by default
-    * Production: PostgreSQL recommended
-    * Use python manage.py makemigrations && python manage.py migrate to manage migrations.
+* Development: SQLite by default
+* Production: PostgreSQL recommended
+* Use python manage.py makemigrations && python manage.py migrate to manage migrations.
 
-    ### API Documentation 
+### API Documentation 
 
-    * GET /api/servicios/
+* GET /api/servicios/
 
-    * You can use tools like Swagger/OpenAPI for more comprehensive API documentation, but a basic overview here can be helpful.
+* You can use tools like Swagger/OpenAPI for more comprehensive API documentation, but a basic overview here can be helpful.
 
-    ### Example API Endpoint: `/api/users/`
+### Example API Endpoint: `/api/users/`
 
-    *** Authentication flow:
+*** Authentication flow:
  
-    * POST to /token using credentials from .env
+* POST to /token using credentials from .env
 
-    * Retrieve access_token
+* Retrieve access_token
 
-    *GET /servicios-clinica/ with Authorization: Bearer <token> header
+*GET /servicios-clinica/ with Authorization: Bearer <token> header
 
 
-    ***Response: JSON array of {id, nombre, descripcion} objects.**
+***Response: JSON array of {id, nombre, descripcion} objects.**
         
-    ### Deployment 
+### Deployment 
 
-    * Set environment variables in .env
-    * Set up PostgreSQL and static files
-    * Run docker-compose up --build --scale web=3 or equivalent for production
+* Set environment variables in .env
+* Set up PostgreSQL and static files
+* Run docker-compose up --build --scale web=3 or equivalent for production
 
-    ### Contributing 
-    * Fork & Branch: Create separate branches per feature
-    * Style: Follow Django best practices
-    * Pull Requests: Ensure peer review
-    * Issues: Report bugs or suggestions via GitHub
+### Contributing 
+* Fork & Branch: Create separate branches per feature
+* Style: Follow Django best practices
+* Pull Requests: Ensure peer review
+* Issues: Report bugs or suggestions via GitHub
 
-    ### License
+### License
 
-    * Distributed under the MIT License. See LICENSE in the repository.
+* Distributed under the MIT License. See LICENSE in the repository.
 
-    ### Contact
+### Contact
 
-    * For support or questions, open an issue on GitHub
+* For support or questions, open an issue on GitHub
