@@ -46,9 +46,6 @@ Limitar pedir citas | Añadir restricciones para evitar solicitudes excesivas. |
 <p data-start="797" data-end="835"><img alt="Burnup" data-start="797" data-end="835" src="Burnup_Chart_2025-04-24.png"></p>
 <p data-start="837" data-end="1360">The Burn-up chart for this sprint indicates a consistent pace in closing issues during the early and middle phases. Toward the end of the sprint, the team accelerated efforts, resolving several high-priority bugs and enhancements in a short period. This final burst was critical in reaching the sprint goal. The trend suggests a high level of engagement and coordination, although future retrospectives may focus on improving the consistency of progress to ensure more predictable delivery rates across the sprint timeline.</p>
 <hr data-start="1362" data-end="1365">
-<h2 data-start="1367" data-end="1389">Client Improvements</h2>
-<p data-start="1391" data-end="1561">Based on feedback received from the client during and after the sprint, the following improvement points have been identified for consideration and future implementation:</p>
-<div class="_tableContainer_16hzy_1"><div tabindex="-1" class="_tableWrapper_16hzy_14 group flex w-fit flex-col-reverse">
 <html>
 <body>
 <!--StartFragment--><h2 data-start="148" data-end="170">Client Improvements</h2>
