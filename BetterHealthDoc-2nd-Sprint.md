@@ -71,7 +71,7 @@
     
 ### Templates
 
-* login_view: Renders the login page for user authentication (login.html)
+*Login_view: Renders the login page for user authentication (login.html)
 
 * register: Displays the patient registration form (register.html)
 
