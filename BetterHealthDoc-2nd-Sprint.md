@@ -1,4 +1,4 @@
-📘 Documentación de BetterHealthWeb
+###Documentación de BetterHealthWeb
 🧭 Descripción General
 BetterHealthWeb es una plataforma web desarrollada para satisfacer las necesidades de una clínica, proporcionando funcionalidades como gestión de pacientes, reservas de citas y visualización de servicios médicos. La aplicación está construida con:
 
