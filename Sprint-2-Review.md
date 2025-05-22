@@ -39,11 +39,11 @@ Limitar pedir citas | Añadir restricciones para evitar solicitudes excesivas. |
 <html>
 <body>
 <!--StartFragment--><h2 data-start="142" data-end="160">Burn-down Graph</h2>
-<p data-start="162" data-end="204"><img alt="Burndown" data-start="162" data-end="204" src="Burndown_Chart_2025-04-24.png"></p>
+<p data-start="162" data-end="204"><img alt="Burndown" data-start="162" data-end="204" src="BurnDownSprint2.png"></p>
 <p data-start="206" data-end="761">The sprint began with an accumulation of open issues, reflecting both newly identified bugs and pending feature requests. As the sprint progressed, the team addressed these issues consistently. A noticeable spike in mid-sprint required quick reprioritization and resource adjustment. Despite this increase, the team demonstrated strong adaptability and collaboration, closing a significant number of issues and successfully meeting the sprint objectives. This behavior showcases a solid ability to manage scope and deliver value under changing conditions.</p>
 <hr data-start="763" data-end="766">
 <h2 data-start="768" data-end="795">Burn-up (Velocity) Graph</h2>
-<p data-start="797" data-end="835"><img alt="Burnup" data-start="797" data-end="835" src="Burnup_Chart_2025-04-24.png"></p>
+<p data-start="797" data-end="835"><img alt="Burnup" data-start="797" data-end="835" src="BurnUpSprint2.png"></p>
 <p data-start="837" data-end="1360">The Burn-up chart for this sprint indicates a consistent pace in closing issues during the early and middle phases. Toward the end of the sprint, the team accelerated efforts, resolving several high-priority bugs and enhancements in a short period. This final burst was critical in reaching the sprint goal. The trend suggests a high level of engagement and coordination, although future retrospectives may focus on improving the consistency of progress to ensure more predictable delivery rates across the sprint timeline.</p>
 <hr data-start="1362" data-end="1365">
 <html>
