@@ -14,7 +14,7 @@
 
 ## Spring Planing Overview
 
-![](ModelKanban25-03-25.png)
+![](kanbanSprint2.png)
 
 https://github.com/users/DiogoPires2003/projects/3
 
